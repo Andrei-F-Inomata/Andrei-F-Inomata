@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/main/assets/capa-mobile.png">
-  <img width="100%" src="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/main/assets/capa.png" alt="Andrei Ferreira Inomata • Análise e Ciência de Dados. A curva mostra 96 horas do índice geomagnético Dst, com mínimo de −387 nT.">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/main/assets/capa-mobile.png?v=2">
+  <img width="100%" src="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/main/assets/capa.png?v=2" alt="Andrei Ferreira Inomata • Análise e Ciência de Dados.">
 </picture>
 
 Desenvolvo projetos de **análise de negócios** e **modelagem preditiva**. Uso SQL e Power BI para entender o que pesa na margem de vendas e Python para estudar eventos raros em séries temporais.
@@ -27,9 +27,9 @@ Pergunta investigada, sua contribuição e um resultado verificável.
 
 ### [Previsão de tempestades geomagnéticas](https://github.com/Andrei-F-Inomata/Predicao-Eventos-Extremos)
 
-**Como antecipar uma tempestade geomagnética?** Com a Equipe CDI, trabalhei em um modelo LSTM para prever o índice Dst a partir de dados de vento solar, posição de satélites e manchas solares.
+**Como antecipar uma tempestade geomagnética?** Com a Equipe CDI, trabalhei em um modelo LSTM para prever o índice Dst, que mede mudanças no campo magnético terrestre, a partir de dados de vento solar, posição de satélites e manchas solares.
 
-> A curva da capa mostra o menor valor observado na série, **−387 nT**. Das **139.872 observações horárias**, apenas **729 (0,52%)** tiveram Dst igual ou inferior a −100 nT. Essa raridade é um bom motivo para avaliar os erros do modelo também durante as tempestades.
+> Das **139.872 observações horárias**, apenas **729 (0,52%)** tiveram Dst igual ou inferior a −100 nT. Essa raridade é um bom motivo para avaliar os erros do modelo também durante as tempestades.
 
 [Explorar o notebook](https://github.com/Andrei-F-Inomata/Predicao-Eventos-Extremos/blob/main/notebooks/PredicaoDST.ipynb) · [Ler o relatório da equipe](https://github.com/Andrei-F-Inomata/Predicao-Eventos-Extremos/blob/main/docs/Relatorio_Equipe_CDI.pdf)
 
@@ -47,7 +47,7 @@ SELECT
 FROM read_csv_auto('data/labels.csv');
 ```
 
-A janela da capa começa 36 horas antes do mínimo e termina 60 horas depois, no período `train_a`. Cada linha representa uma hora. Uma mesma tempestade pode durar várias horas.
+Cada linha representa uma hora. Uma mesma tempestade pode durar várias horas.
 
 </details>
 
