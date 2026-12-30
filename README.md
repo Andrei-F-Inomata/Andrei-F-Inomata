@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/main/assets/capa-mobile.png?v=2">
-  <img width="100%" src="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/main/assets/capa.png?v=2" alt="Andrei Ferreira Inomata • Análise e Ciência de Dados.">
+  <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/d985d6e72d83837dc84907b6046ebee5a20b3b90/assets/capa-mobile.png">
+  <img width="100%" src="https://raw.githubusercontent.com/Andrei-F-Inomata/Andrei-F-Inomata/d985d6e72d83837dc84907b6046ebee5a20b3b90/assets/capa.png" alt="Andrei Ferreira Inomata • Análise e Ciência de Dados.">
 </picture>
 
 Desenvolvo projetos de **análise de negócios** e **modelagem preditiva**. Uso SQL e Power BI para entender o que pesa na margem de vendas e Python para estudar eventos raros em séries temporais.
